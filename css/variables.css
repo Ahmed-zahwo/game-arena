@@ -1,0 +1,20 @@
+:root {
+  --clr-primary: #CBFE1C;
+  --clr-bg: #0B0E13;
+  --clr-white: #FFFFFF;
+  --clr-text: #E5E7EB;
+  --clr-text-muted: #9CA3AF;
+  --clr-surface: #11151C;
+  --fs-h1: 3.75rem; 
+  --fs-h2: 3rem;    
+  --fs-h3: 1.25rem; 
+  --fs-body: 1rem;  
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --transition: 0.3s ease;
+  --shadow-primary: 0 0 20px rgba(203, 254, 28, 0.25);
+}
